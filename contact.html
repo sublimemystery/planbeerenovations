@@ -52,17 +52,18 @@
 <input name="_autoresponse" type="hidden" value="Thanks for contacting Plan Bee Renovations! We received your estimate request and will get back to you soon. If you think of anything else, or have more photos of the project, just reply to this email. - Eric, Plan Bee Renovations"/>
 <input aria-hidden="true" autocomplete="off" class="honeypot" name="_honey" tabindex="-1" type="text"/>
 <div class="row">
-<div class="field"><label for="name">Your Name <span class="req">*</span></label><input autocomplete="name" id="name" name="name" required=""/></div>
+<div class="field"><label for="first_name">First Name <span class="req">*</span></label><input autocomplete="given-name" id="first_name" name="first_name" required=""/></div>
+<div class="field"><label for="last_name">Last Name <span class="req">*</span></label><input autocomplete="family-name" id="last_name" name="last_name" required=""/></div>
+</div>
+<div class="row">
 <div class="field"><label for="phone">Phone</label><input autocomplete="tel" id="phone" name="phone" type="tel"/></div>
-</div>
-<div class="row">
 <div class="field"><label for="email">Email <span class="req">*</span></label><input autocomplete="email" id="email" name="email" required="" type="email"/><div class="hint">We'll send a confirmation here.</div></div>
-<div class="field"><label for="city">City <span class="req">*</span></label><input autocomplete="address-level2" id="city" name="city" required=""/></div>
 </div>
 <div class="row">
-<div class="field"><label for="county">County</label><select id="county" name="county"><option value="">Choose One</option><option>Galveston County</option><option>Harris County</option><option>Brazoria County</option><option>Other / Not Sure</option></select></div>
-<div class="field"><label for="service">Type of Project <span class="req">*</span></label><select id="service" name="project_type" required=""><option value="">Choose One</option><option>Kitchen Remodeling</option><option>Bathroom Remodeling</option><option>Flooring and Tile</option><option>Drywall and Painting</option><option>Carpentry, Doors and Windows</option><option>Siding and Exterior Repair</option><option>Decks, Fences and Patio Covers</option><option>Something Else</option></select></div>
+<div class="field"><label for="city">City <span class="req">*</span></label><input autocomplete="address-level2" id="city" name="city" required=""/></div>
+<div class="field"><label for="county">County</label><select id="county" name="county" onchange="var o=document.getElementById('county_other_wrap');o.style.display=this.value==='Other'?'block':'none';document.getElementById('county_other').required=this.value==='Other'"><option value="">Choose One</option><option>Galveston</option><option>Harris</option><option>Brazoria</option><option value="Other">Other</option></select><div id="county_other_wrap" style="display:none;margin-top:10px"><input aria-label="Your county" id="county_other" name="county_other" placeholder="Type your county"/></div></div>
 </div>
+<div class="field"><label for="service">Type of Project <span class="req">*</span></label><select id="service" name="project_type" required=""><option value="">Choose One</option><option>Kitchen Remodeling</option><option>Bathroom Remodeling</option><option>Flooring and Tile</option><option>Drywall and Painting</option><option>Carpentry, Doors and Windows</option><option>Siding and Exterior Repair</option><option>Decks, Fences and Patio Covers</option><option>Something Else</option></select></div>
 <div class="field"><label for="details">Describe Your Project <span class="req">*</span></label><textarea id="details" name="project_details" placeholder="What would you like done? Rough size of the area, materials you like, and when you'd like to start." required=""></textarea></div>
 <div class="row">
 <div class="field"><label for="timeline">When Would You Like to Start?</label><select id="timeline" name="timeline"><option value="">Choose One</option><option>As Soon as Possible</option><option>Within 1 Month</option><option>1 To 3 Months</option><option>Just Planning / Getting Prices</option></select></div>
