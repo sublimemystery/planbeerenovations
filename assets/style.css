@@ -327,3 +327,32 @@ footer li a:hover::before,.card .ticks a:hover::before{opacity:1}
 .ba-before{background:rgba(18,18,18,.85);color:#fff}
 .ba-after{background:var(--gold);color:var(--black)}
 .ba-progress{background:#ffffff;color:var(--black)}
+
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.reviews.one{grid-template-columns:1fr;max-width:760px;margin:0 auto}
+.review{margin:0;background:var(--white);border:1px solid #e8e2d0;border-radius:var(--radius);padding:34px 32px 28px;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+.review-mark{position:absolute;top:-22px;left:28px;width:48px;height:48px;background:#111;color:var(--gold,#f5b800);font:700 44px/58px Georgia,serif;text-align:center;clip-path:polygon(25% 3%,75% 3%,100% 50%,75% 97%,25% 97%,0 50%)}
+.review blockquote{margin:6px 0 18px;font-size:19px;line-height:1.6;color:#222}
+.review figcaption strong{display:block;font-size:16px}
+.review figcaption span{display:block;color:var(--muted);font-size:14px;margin-top:2px}
+
+/* clickable service cards */
+a.card-link{text-decoration:none;color:inherit;cursor:pointer}
+a.card-link:hover .more{color:var(--gold-dark)}
+
+/* BEEfore badge */
+.ba-before{text-transform:none;letter-spacing:.5px}
+.ba-before b{color:var(--gold,#f5b800);font-weight:800}
+
+/* honey-do list */
+.honeydo-note{background:#fff8d6;border:1px solid #ecd98a;border-radius:6px;padding:30px 30px 24px;box-shadow:0 14px 30px rgba(0,0,0,.08);transform:rotate(1.5deg);position:relative;max-width:440px;justify-self:center;background-image:repeating-linear-gradient(transparent 0 35px,#ead98f 35px 36px);background-position:0 62px}
+.honeydo-note::before{content:"";position:absolute;top:-14px;left:50%;width:34px;height:30px;margin-left:-17px;background:#121212;clip-path:var(--hex)}
+.note-title{font:700 26px/1.2 "Segoe Print","Bradley Hand","Comic Sans MS",cursive;margin-bottom:12px;color:#121212}
+.honeydo-note ul{list-style:none;margin:0;padding:0}
+.honeydo-note li{font:18px/36px "Segoe Print","Bradley Hand","Comic Sans MS",cursive;color:#333;padding-left:30px;position:relative}
+.honeydo-note li::before{content:"";position:absolute;left:0;top:10px;width:16px;height:16px;border:2px solid #121212;border-radius:3px}
+.honeydo-note li::after{content:"";position:absolute;left:3px;top:4px;width:16px;height:9px;border-left:3px solid var(--gold-dark,#c99400);border-bottom:3px solid var(--gold-dark,#c99400);transform:rotate(-45deg)}
+.note-sign{text-align:right;font:700 20px "Segoe Print","Bradley Hand","Comic Sans MS",cursive;color:var(--gold-dark,#c99400);margin-top:10px}
+@media (max-width:960px){.honeydo-note{margin-top:30px;transform:none}}
+.honeydo-wrap{max-width:760px;text-align:center}.honeydo-wrap .eyebrow{justify-content:center}
